@@ -35,6 +35,9 @@ You upload a photo. You get:
 > 🌻 **Sunflower** · 96% confident
 >
 > *This photo clearly shows a sunflower. Its dominant colours are yellow and brown, and the bloom has large bright-yellow petals surrounding a big dark brown centre. Its foliage typically consists of broad, heart-shaped, rough green leaves on a tall, thick stem. It is commonly found in open, sunny fields and farms. Young sunflowers follow the sun across the sky, a behaviour called heliotropism.*
+>
+> <br> <img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/b9174059-1487-47d9-abe2-36001a8d0e1a" /> </br>
+
 
 <sub>Example output. The wording changes with the photo and the model's confidence.</sub>
 
