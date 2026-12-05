@@ -14,7 +14,8 @@ A CNN names the flower · Grad-CAM shows where it looked · k-means finds the co
 
 <br>
 
-<img src="screenshots/10b_full_result.png" alt="Flower Atlas result screen" width="880">
+<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/80b329a6-9f4e-4274-beb5-124f598498f0" />
+
 
 <!-- Optional: record a 10-second screen capture and save it as screenshots/demo.gif, then uncomment:
 <br><br>
@@ -60,14 +61,19 @@ You upload a photo. You get:
 
 <table>
   <tr>
-    <td align="center"><img src="screenshots/09c_heatmap.png" width="290"><br><sub><b>Grad-CAM</b><br>where the model looked</sub></td>
-    <td align="center"><img src="screenshots/08a_colors.png" width="290"><br><sub><b>Colour palette</b><br>measured from the pixels</sub></td>
-    <td align="center"><img src="screenshots/07b_urdu.png" width="290"><br><sub><b>Urdu mode</b><br>written, not translated</sub></td>
+    <td align="center"><img width="350" height="200" alt="image" src="https://github.com/user-attachments/assets/fa45c875-043a-4e68-8c90-ae3ee77c30a1" /><br><sub><b>Grad-CAM</b><br>where the model looked</sub></td>
+    <td align="center"><img width="350" height="200" alt="image" src="https://github.com/user-attachments/assets/41d8e08a-e8f7-4997-a5fd-04e01b2cd559" /><br><sub><b>Colour palette</b><br>measured from the pixels</sub></td>
+    <td align="center"><img width="350" height="200" alt="image" src="https://github.com/user-attachments/assets/89221e31-f87d-431d-abd7-a02b4beddbfe" /><br><sub><b>Urdu mode</b><br>written, not translated</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="screenshots/07_description.png" width="290"><br><sub><b>English description</b><br>detailed mode</sub></td>
-    <td align="center"><img src="screenshots/10a_empty.png" width="290"><br><sub><b>Start screen</b><br>settings in the sidebar</sub></td>
-    <td align="center"><img src="screenshots/11b_table_matrix.png" width="290"><br><sub><b>Model performance</b><br>metrics and confusion matrix</sub></td>
+    <td align="center"><img width="350" height="200" alt="image" src="https://github.com/user-attachments/assets/f4bebb30-dbbb-4514-b6e8-0b33fc43f309" /><br><sub><b>English description</b><br>detailed mode</sub></td>
+    <td align="center"><img width="350" height="200" alt="image" src="https://github.com/user-attachments/assets/df0676ad-1888-4a39-acf7-b3a1b8bc66b8" />
+<br><sub><b>Start screen</b><br>settings in the sidebar</sub></td>
+    <td align="center"><img width="350" height="200" alt="image" src="https://github.com/user-attachments/assets/6a5531dd-c88b-4c5a-b1ce-cdeb4af8474d" />
+<br><sub><b>Model performance</b><br>metrics and confusion matrix</sub></td>
+    <td align="center"><img width="350" height="200" alt="image" src="https://github.com/user-attachments/assets/acacf4be-3b5f-48f4-be09-c9b15d36472b" />
+
+<br><sub><b>Model performance</b><br>metrics and confusion matrix</sub></td>
   </tr>
 </table>
 
