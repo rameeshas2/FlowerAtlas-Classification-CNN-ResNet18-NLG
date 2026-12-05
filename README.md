@@ -294,7 +294,7 @@ From the photo itself. The app takes the central part of the image, removes gree
 
 ## 💗 Author
 
-**[Your Name]** · [Your University] · 8th semester
+**Rameesha Shahid** · University of Lahore · 8th semester
 
 [![GitHub](https://img.shields.io/badge/GitHub-rameeshas2-181717?style=flat-square&logo=github)](https://github.com/rameeshas2)
 [![Portfolio](https://img.shields.io/badge/Portfolio-rameeshas2.github.io-cfa25e?style=flat-square)](https://rameeshas2.github.io)
