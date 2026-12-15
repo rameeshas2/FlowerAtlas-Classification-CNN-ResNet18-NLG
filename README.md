@@ -64,13 +64,20 @@ You upload a photo. You get:
   <tr>
     <td align="center"><img width="500" height="246" alt="image" src="https://github.com/user-attachments/assets/be253761-3142-4472-ab3c-ef58a140fe4b" />
 <br><sub><b>Grad-CAM</b><br>where the model looked</sub></td>
-    <td align="center"><img src="screenshots/08a_colors.png" width="290"><br><sub><b>Colour palette</b><br>measured from the pixels</sub></td>
-    <td align="center"><img src="screenshots/07b_urdu.png" width="290"><br><sub><b>Urdu mode</b><br>written, not translated</sub></td>
+    <td align="center"><img width="500" height="246" alt="image" src="https://github.com/user-attachments/assets/f33e24b8-e18a-4029-93cb-42c22bf0b50c" />
+<br><sub><b>Colour palette</b><br>measured from the pixels</sub></td>
+    <td align="center"><img width="500" height="246" alt="image" src="https://github.com/user-attachments/assets/f212e79c-d51e-425f-9551-9023c4f2ad91" />
+<br><sub><b>Urdu mode</b><br>written, not translated</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="screenshots/07_description.png" width="290"><br><sub><b>English description</b><br>detailed mode</sub></td>
-    <td align="center"><img src="screenshots/10a_empty.png" width="290"><br><sub><b>Start screen</b><br>settings in the sidebar</sub></td>
-    <td align="center"><img src="screenshots/11b_table_matrix.png" width="290"><br><sub><b>Model performance</b><br>metrics and confusion matrix</sub></td>
+    <td align="center"><img width="500" height="246" alt="image" src="https://github.com/user-attachments/assets/67742fb8-d092-47f1-b2b1-5bf19b283e43" />
+<br><sub><b>English description</b><br>detailed mode</sub></td>
+    <td align="center"><img width="500" height="246" alt="image" src="https://github.com/user-attachments/assets/f1f62bae-49fd-4db9-88c1-3141e6bb8c63" />
+<br><sub><b>Start screen</b><br>settings in the sidebar</sub></td>
+    <td align="center"><img width="500" height="246" alt="image" src="https://github.com/user-attachments/assets/def6613e-2536-4267-9b1b-ddcab013cba1" /><br>
+      <img width="258" height="243" alt="image" src="https://github.com/user-attachments/assets/294db35e-c038-406e-a8b5-e15bc44fa813" />
+
+><br><sub><b>Model performance</b><br>metrics and confusion matrix</sub></td>
   </tr>
 </table>
 
