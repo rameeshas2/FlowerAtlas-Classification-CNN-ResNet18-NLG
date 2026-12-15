@@ -301,6 +301,5 @@ From the photo itself. The app takes the central part of the image, removes gree
 
 <br>
 
-Made with 💗 in Lahore
 
 </div>
