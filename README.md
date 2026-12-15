@@ -14,8 +14,7 @@ A CNN names the flower · Grad-CAM shows where it looked · k-means finds the co
 
 <br>
 
-<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/80b329a6-9f4e-4274-beb5-124f598498f0" />
-
+<img src="screenshots/10b_full_result.png" alt="Flower Atlas result screen" width="880">
 
 <!-- Optional: record a 10-second screen capture and save it as screenshots/demo.gif, then uncomment:
 <br><br>
@@ -34,10 +33,7 @@ You upload a photo. You get:
 
 > 🌻 **Sunflower** · 96% confident
 >
-> *This photo clearly shows a sunflower. Its dominant colours are yellow and brown, and the bloom has large bright-yellow petals surrounding a big dark brown centre. Its foliage typically consists of broad, heart-shaped, rough green leaves on a tall, thick stem. It is commonly found in open, sunny fields and farms. Young sunflowers follow the sun across the sky, a behaviour called heliotropism.*
->
-> <br> <img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/b9174059-1487-47d9-abe2-36001a8d0e1a" /> </br>
-
+> *This photo clearly shows a sunflower. Its dominant colours are yellow and brown, and the bloom has large bright-yellow petals surrounding a big dark brown centre. Its foliage typically consists of broad, heart-shaped, rough green leaves on a tall, thick stem. It is commonly found in open, sunny fields and farms. Its main season is summer, and it blooms mostly from July to September. It is found most in North America, where it is native, and grown as a crop in Ukraine, Russia, Argentina and China. Young sunflowers follow the sun across the sky, a behaviour called heliotropism.*
 
 <sub>Example output. The wording changes with the photo and the model's confidence.</sub>
 
@@ -50,11 +46,12 @@ You upload a photo. You get:
 | 🔍 | **Flower recognition** | 5 classes (daisy, dandelion, rose, sunflower, tulip) using ResNet18 transfer learning |
 | 🔥 | **Explainability** | Grad-CAM heatmap of the regions that drove the prediction |
 | 🎨 | **Colour analysis** | Dominant petal colours from the photo's pixels (k-means, green foliage removed) |
+| 🌱 | **Growing season** | Season, main blooming months (with a 12-month calendar) and where each flower is found most |
 | 📝 | **NLG descriptions** | Knowledge base + rule-based generation, brief or detailed |
 | 🌍 | **English and Urdu** | Separate Urdu templates, not machine-translated |
 | 🎚️ | **Confidence-aware wording** | "clearly shows" (90%+), "most likely" (60-90%), "not very sure" (below 60%) plus the runner-up flower |
 | 🤖 | **Neural caption (optional)** | BLIP image-to-text transformer, for comparison with the rule-based text |
-| 🛡️ | **Flower checker (optional)** | CLIP zero-shot check that rejects non-flower photos |
+| 🛡️ | **Flower checker** | CLIP zero-shot check that rejects non-flower photos (switch it off in the sidebar if you like) |
 | 📷 | **Easy input** | Upload or camera, top-3 confidence bars, downloadable report |
 | 📊 | **Performance tab** | Accuracy, per-class precision, recall, F1 and a confusion matrix |
 
@@ -64,19 +61,14 @@ You upload a photo. You get:
 
 <table>
   <tr>
-    <td align="center"><img width="350" height="200" alt="image" src="https://github.com/user-attachments/assets/fa45c875-043a-4e68-8c90-ae3ee77c30a1" /><br><sub><b>Grad-CAM</b><br>where the model looked</sub></td>
-    <td align="center"><img width="350" height="200" alt="image" src="https://github.com/user-attachments/assets/41d8e08a-e8f7-4997-a5fd-04e01b2cd559" /><br><sub><b>Colour palette</b><br>measured from the pixels</sub></td>
-    <td align="center"><img width="350" height="200" alt="image" src="https://github.com/user-attachments/assets/89221e31-f87d-431d-abd7-a02b4beddbfe" /><br><sub><b>Urdu mode</b><br>written, not translated</sub></td>
+    <td align="center"><img src="screenshots/09c_heatmap.png" width="290"><br><sub><b>Grad-CAM</b><br>where the model looked</sub></td>
+    <td align="center"><img src="screenshots/08a_colors.png" width="290"><br><sub><b>Colour palette</b><br>measured from the pixels</sub></td>
+    <td align="center"><img src="screenshots/07b_urdu.png" width="290"><br><sub><b>Urdu mode</b><br>written, not translated</sub></td>
   </tr>
   <tr>
-    <td align="center"><img width="350" height="200" alt="image" src="https://github.com/user-attachments/assets/f4bebb30-dbbb-4514-b6e8-0b33fc43f309" /><br><sub><b>English description</b><br>detailed mode</sub></td>
-    <td align="center"><img width="350" height="200" alt="image" src="https://github.com/user-attachments/assets/df0676ad-1888-4a39-acf7-b3a1b8bc66b8" />
-<br><sub><b>Start screen</b><br>settings in the sidebar</sub></td>
-    <td align="center"><img width="350" height="200" alt="image" src="https://github.com/user-attachments/assets/6a5531dd-c88b-4c5a-b1ce-cdeb4af8474d" />
-<br><sub><b>Model performance</b><br>metrics and confusion matrix</sub></td>
-    <td align="center"><img width="350" height="200" alt="image" src="https://github.com/user-attachments/assets/acacf4be-3b5f-48f4-be09-c9b15d36472b" />
-
-<br><sub><b>Model performance</b><br>metrics and confusion matrix</sub></td>
+    <td align="center"><img src="screenshots/07_description.png" width="290"><br><sub><b>English description</b><br>detailed mode</sub></td>
+    <td align="center"><img src="screenshots/10a_empty.png" width="290"><br><sub><b>Start screen</b><br>settings in the sidebar</sub></td>
+    <td align="center"><img src="screenshots/11b_table_matrix.png" width="290"><br><sub><b>Model performance</b><br>metrics and confusion matrix</sub></td>
   </tr>
 </table>
 
@@ -86,7 +78,7 @@ You upload a photo. You get:
 
 ```mermaid
 flowchart LR
-    A[📷 Photo] --> B[🛡️ Flower checker<br/>CLIP, optional]
+    A[📷 Photo] --> B[🛡️ Flower checker<br/>CLIP]
     B --> C[🧠 ResNet18<br/>class + confidence]
     C --> D[🔥 Grad-CAM<br/>heatmap]
     A --> E[🎨 k-means<br/>colour palette]
@@ -99,7 +91,7 @@ flowchart LR
 
 | Stage | What happens | Example |
 |---|---|---|
-| 1. Content determination | Choose which facts to say | class, confidence, colours, petals, leaves, habitat, one fun fact |
+| 1. Content determination | Choose which facts to say | class, confidence, colours, petals, leaves, habitat, season, regions, one fun fact |
 | 2. Sentence planning | Order the facts, pick wording variants | opener first, then appearance, then leaves |
 | 3. Surface realisation | Turn them into fluent sentences | *"This most likely shows a rose."* |
 
@@ -167,6 +159,9 @@ python -m streamlit run flower_atlas.py
 
 Then open <kbd>http://localhost:8501</kbd> and drop in a flower photo. 🌸
 
+> [!NOTE]
+> The first time the flower checker runs, it downloads the CLIP model (about 600 MB). After that it starts quickly. You can switch the checker off in the sidebar.
+
 <details>
 <summary><b>Dataset and model file</b></summary>
 
@@ -184,8 +179,7 @@ Then open <kbd>http://localhost:8501</kbd> and drop in a flower photo. 🌸
 
 ```
 .
-├── flower_atlas.py            # Main Streamlit app (with optional CLIP flower checker)
-├── flower_atlas_no_clip.py    # Lightweight version without the CLIP checker
+├── flower_atlas.py            # Streamlit app (classifier, Grad-CAM, NLG, CLIP flower checker)
 ├── class_counts.py            # Counts images per class and draws the chart
 ├── flower_resnet18.pth        # Trained model weights
 ├── requirements.txt
@@ -193,15 +187,6 @@ Then open <kbd>http://localhost:8501</kbd> and drop in a flower photo. 🌸
 ├── screenshots/               # Images used in this README
 └── data/flowers/              # Dataset
 ```
-
-<br>
-
-## 🔀 Two versions
-
-| File | Best for | Notes |
-|---|---|---|
-| `flower_atlas.py` | The full experience | Adds a CLIP **flower checker** that rejects non-flower photos. Needs `transformers` and a one-time download of about 600 MB. |
-| `flower_atlas_no_clip.py` | Fast start, low memory | Only a low-confidence warning. No `transformers` unless the optional BLIP caption is switched on. |
 
 <br>
 
@@ -220,7 +205,8 @@ Then open <kbd>http://localhost:8501</kbd> and drop in a flower photo. 🌸
 
 <br>
 
-- The petal, leaf and habitat sentences come from a **knowledge base** for the predicted class. They are not detected in the photo, so a wrong prediction gives a wrong description.
+- The petal, leaf, season and region sentences come from a **knowledge base** for the predicted class. They are not detected in the photo, so a wrong prediction gives a wrong description.
+- Bloom months are for the **Northern Hemisphere** and vary with local climate.
 - Only 5 species. Colour naming uses simple HSV rules and can be affected by lighting.
 - The Urdu text should be reviewed by a native speaker.
 
