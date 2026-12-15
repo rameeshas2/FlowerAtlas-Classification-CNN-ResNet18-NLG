@@ -62,7 +62,7 @@ You upload a photo. You get:
 
 <table>
   <tr>
-    <td align="center"><img width="500" height="146" alt="image" src="https://github.com/user-attachments/assets/be253761-3142-4472-ab3c-ef58a140fe4b" />
+    <td align="center"><img width="500" height="246" alt="image" src="https://github.com/user-attachments/assets/be253761-3142-4472-ab3c-ef58a140fe4b" />
 <br><sub><b>Grad-CAM</b><br>where the model looked</sub></td>
     <td align="center"><img src="screenshots/08a_colors.png" width="290"><br><sub><b>Colour palette</b><br>measured from the pixels</sub></td>
     <td align="center"><img src="screenshots/07b_urdu.png" width="290"><br><sub><b>Urdu mode</b><br>written, not translated</sub></td>
