@@ -14,7 +14,8 @@ A CNN names the flower · Grad-CAM shows where it looked · k-means finds the co
 
 <br>
 
-<img src="screenshots/10b_full_result.png" alt="Flower Atlas result screen" width="880">
+<img width="800" height="597" alt="image" src="https://github.com/user-attachments/assets/a1695012-f0c5-40d8-b968-facfab0c50fd" />
+
 
 <!-- Optional: record a 10-second screen capture and save it as screenshots/demo.gif, then uncomment:
 <br><br>
