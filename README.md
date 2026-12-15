@@ -205,9 +205,11 @@ Then open <kbd>http://localhost:8501</kbd> and drop in a flower photo. 🌸
 > **The classifier is closed-set.** It has only 5 outputs, so it must pick a flower even for a photo of something else. For example, a portrait was once labelled "Rose" at about 66%.
 
 <div align="center">
-<img src="screenshots/09a_before.png" width="330" alt="Before the flower checker">
+<img width="500" height="230" alt="image" src="https://github.com/user-attachments/assets/c9985501-c2d0-44ac-8b42-a6cd04e872bf" />
+
 &nbsp;&nbsp;➜&nbsp;&nbsp;
-<img src="screenshots/09b_after.png" width="330" alt="After the flower checker">
+<img width="500" height="230" alt="image" src="https://github.com/user-attachments/assets/dccf9d50-96df-4748-8727-442bba729ffe" />
+
 <br>
 <sub><b>Left:</b> a portrait forced into a flower class. <b>Right:</b> the CLIP checker rejects it.</sub>
 </div>
