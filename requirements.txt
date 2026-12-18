@@ -1,0 +1,9 @@
+torch
+torchvision
+streamlit>=1.41
+pillow
+numpy
+matplotlib
+pandas
+# optional, for the BLIP neural caption
+transformers
