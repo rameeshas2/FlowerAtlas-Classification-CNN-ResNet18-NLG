@@ -143,7 +143,7 @@ Split (seed 42): **3,453 train · 431 validation · 433 test** (about 80 / 10 / 
 <!-- TODO: replace XX.X with the accuracy shown in the app's "Model performance" tab -->
 <div align="center">
 
-### Test accuracy: **XX.X%**
+### Test accuracy: **86.6%**
 <sub>on 433 unseen test images</sub>
 
 </div>
